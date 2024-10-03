@@ -55,5 +55,9 @@ print(df.head())
 
 ```
 
+![image](https://github.com/user-attachments/assets/bb8821e8-2b1c-42d0-a2e1-f9ff28a9fe7c)
+
+
 
 ## Data Cleaning
+Pada proses data cleaning, yang dilakukan adalah mengisi nilai type2 pada pokemon dengan nilai "None" karena tidak semua pokemon memiliki type2.
